@@ -7,6 +7,9 @@
 <meta name="description" content="SmartGrade is a free exam coach for A-level Maths and Psychology. Rate every topic, build your week, log your papers and see where your marks went. No account, and your data stays on your device.">
 <meta name="theme-color" content="#3A2BD6">
 <link rel="canonical" href="https://smartgrade-site.vercel.app/">
+<link rel="alternate" hreflang="en-GB" href="https://smartgrade-site.vercel.app/">
+<link rel="alternate" hreflang="tr" href="https://smartgrade-site.vercel.app/tr/">
+<link rel="alternate" hreflang="x-default" href="https://smartgrade-site.vercel.app/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="SmartGrade · The exam coach for A-level Maths and Psychology">
 <meta property="og:description" content="Rate every topic, build your week, log your papers and see where your marks went. Free, no account, data stays on your device.">
@@ -71,6 +74,12 @@ img,svg{display:block}
 .btn-line:hover{border-color:var(--ink)}
 .btn-sm{min-height:44px;padding:10px 16px;font-size:15px}
 
+.lang{display:inline-flex;align-items:center;justify-content:center;min-width:44px;height:44px;padding:0 10px;border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font:600 14px var(--font);letter-spacing:.04em;transition:background .2s,border-color .2s}
+.lang:hover{background:rgba(255,255,255,.1);border-color:#fff}
+.mobile-menu .lang-row{display:flex;gap:8px;margin-bottom:var(--s-4)}
+.mobile-menu .lang-row a:not(.btn){display:inline-flex;align-items:center;min-height:44px;padding:0 14px;font-size:16px;border:1px solid rgba(255,255,255,.35);color:#fff;text-decoration:none;font-weight:600}
+.mobile-menu .lang-row a[aria-current=page]:not(.btn){background:#fff;color:var(--brand)}
+.tr-note{margin-top:var(--s-4);font-size:14px;color:var(--on-brand-soft)}
 /* ---------- Header ---------- */
 .top{position:sticky;top:0;z-index:50;background:var(--brand);color:#fff;transition:background .3s,box-shadow .3s}
 [data-theme=dark] .top{background:var(--night)}
@@ -372,6 +381,7 @@ footer .logo{margin-bottom:var(--s-4)}
       </ul>
       <div class="nav-right">
         <button type="button" class="icon-btn" id="tema" aria-pressed="false" aria-label="Switch to dark theme"><svg class="i sun"><use href="#i-sun"/></svg><svg class="i moon"><use href="#i-moon"/></svg></button>
+        <a class="lang" href="tr/" hreflang="tr" lang="tr" title="Türkçe">TR<span class="sr"> Türkçe</span></a>
         <a class="btn btn-lime btn-sm nav-cta" href="https://smartgrade-app.vercel.app" rel="noopener">Open the app</a>
         <button type="button" class="icon-btn menu-btn" id="menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Open menu"><svg class="i"><use href="#i-menu"/></svg></button>
       </div>
@@ -384,6 +394,7 @@ footer .logo{margin-bottom:var(--s-4)}
         <li><a href="#privacy">Privacy</a></li>
         <li><a href="#faq">FAQ</a></li>
       </ul>
+      <div class="lang-row" aria-label="Language"><a href="./" aria-current="page" lang="en">English</a><a href="tr/" hreflang="tr" lang="tr">Türkçe</a></div>
       <a class="btn btn-lime" href="https://smartgrade-app.vercel.app" rel="noopener">Open the app</a>
     </div>
   </div>
