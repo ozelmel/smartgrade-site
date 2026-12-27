@@ -1,3 +1,2 @@
 User-agent: *
 Allow: /
-Sitemap: https://smartgrade-site.vercel.app/sitemap.xml
